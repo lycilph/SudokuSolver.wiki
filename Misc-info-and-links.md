@@ -32,11 +32,7 @@ Goals:
  * Make a program that can recognize a puzzle in a picture (openCV and OCR???)
  *    (https://stackoverflow.com/questions/59182827/how-to-get-the-cells-of-a-sudoku-grid-with-opencv)
 
-Todo:
- * Make a log of what the solver does (fix outputting from strategies that makes no changes to the grid state)
- * Fix/make proper tests for strategies
- * private static readonly Lazy<Singleton> instance = new Lazy<Singleton>(() => new Singleton());
- * Investigate these strategies:
+Investigate these strategies:
  * Chute remote pairs (https://www.sudokuwiki.org/Chute_Remote_Pairs)
  * Simple Coloring (https://hodoku.sourceforge.net/en/tech_col.php)
  * XY-Wing
