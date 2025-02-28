@@ -14,6 +14,10 @@ Techniques:
  
 Assets
  * Icons: https://lucide.dev/
+
+Dev links:
+* MVVM Community toolkit: https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/
+* MahApps library: https://mahapps.com/
  
 Example of implementation:
  * https://github.com/kurtanr/SimpleSudokuSolver
@@ -30,7 +34,7 @@ Goals:
  * Make a ui in WPF
  * Make a ui in blazor (and hosted on github pages)
  * Make a program that can recognize a puzzle in a picture (openCV and OCR???)
- *    (https://stackoverflow.com/questions/59182827/how-to-get-the-cells-of-a-sudoku-grid-with-opencv)
+   * (https://stackoverflow.com/questions/59182827/how-to-get-the-cells-of-a-sudoku-grid-with-opencv)
 
 Investigate these strategies:
  * Chute remote pairs (https://www.sudokuwiki.org/Chute_Remote_Pairs)
