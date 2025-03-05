@@ -1,8 +1,8 @@
 Figure out what terms to user where in the code...
 
-* Digit / Values: What should I use?
-* Hints / Marks / Candidates: What should I use?
-* Clues / Hints: What should the given values of a puzzle be called?
+* ~~Digit /~~ **Values**: What should I use?
+* ~~Hints / Marks /~~ **Candidates**: What should I use?
+* **Clues** ~~/ Hints~~: What should the given values of a puzzle be called?
 
 Terms
 * Box: A 3x3 group of cells, a sudoku grid consists of a 3x3 group of boxes
