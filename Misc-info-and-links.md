@@ -12,6 +12,9 @@ Techniques:
  * Bipartite graph matching
  * Constraint satisfaction problem
  
+Grading sudoku puzzles:
+* https://www.sudokugrader.com/
+
 Assets
  * Icons: https://lucide.dev/
 
