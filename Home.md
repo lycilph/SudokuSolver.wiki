@@ -5,3 +5,6 @@ Welcome to the SudokuSolver wiki!
 [Terms and vocabulary](Terms)
 
 [Test data](Test-data)
+
+Tools used:
+* [Wireframing tool (PenPot)](https://design.penpot.app/)
