@@ -7,4 +7,5 @@ Welcome to the SudokuSolver wiki!
 [Test data](Test-data)
 
 Tools used:
-* [Wireframing tool (PenPot)](https://design.penpot.app/)
+* [Wireframing tool (PenPot)](https://design.penpot.app/) OR
+* [Wireframe cc](https://wireframe.cc/)
