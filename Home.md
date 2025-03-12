@@ -8,4 +8,4 @@ Welcome to the SudokuSolver wiki!
 
 Tools used:
 * [Wireframing tool (PenPot)](https://design.penpot.app/)
-* [Diagramming](https://app.diagrams.net/) (see file in Documentation folder)
+* [Diagramming tool (Draw.io)](https://app.diagrams.net/) (see file in Documentation folder)
