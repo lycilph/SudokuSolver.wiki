@@ -21,6 +21,7 @@ Assets
 Dev links:
 * MVVM Community toolkit: https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/
 * MahApps library: https://mahapps.com/
+* Blazor guide: https://learn.microsoft.com/da-dk/dotnet/architecture/blazor-for-web-forms-developers/?WT.mc_id=dotnet-35129-website
  
 Example of implementation:
  * https://github.com/kurtanr/SimpleSudokuSolver
