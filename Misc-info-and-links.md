@@ -15,6 +15,7 @@ Techniques:
 Grading sudoku puzzles:
 * https://www.sudokugrader.com/
 * https://www.sudokuoftheday.com/difficulty (https://www.sudokuoftheday.com/creation)
+* https://www.sudokuwiki.org/Sudoku_Creation_and_Grading.pdf
 
 Assets
  * Icons: https://lucide.dev/
