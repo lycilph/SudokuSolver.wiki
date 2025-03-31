@@ -44,9 +44,6 @@ Goals:
    * (https://stackoverflow.com/questions/59182827/how-to-get-the-cells-of-a-sudoku-grid-with-opencv)
 
 Investigate these strategies:
- * Chute remote pairs (https://www.sudokuwiki.org/Chute_Remote_Pairs)
- * 2-string kite
- * Skyscraper
  * Simple Coloring (https://hodoku.sourceforge.net/en/tech_col.php)
  * XY-Wing
  * X-chains
