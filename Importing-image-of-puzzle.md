@@ -21,6 +21,9 @@ Ideas:
 Algorithm (idea):
 * Extract grid: gray, blur, threshold, largest contour, warp perspective
 * Extract cells: gray, threshold, dilate/erode?, canny?, contours, filter for size (base on % of image?)...
+   * Option 1: find squares using contours
+   * Option 2: Just cut into 9 x 9 squares based on image size
+   * Option 3: Line seqmentation using hough transform and finding intersections
 * Extract digit: gray, blur?, threshold, contours, sort by center of mass (sort by y, chunk, sort by x, merge), ignore if area filled < 3 % (should be an empty cell), ocr
 * Check for solution
 * Also check that 81 cells was found
