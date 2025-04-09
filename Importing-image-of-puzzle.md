@@ -2,10 +2,16 @@ Resources:
 * https://maker.pro/raspberry-pi/tutorial/grid-detection-with-opencv-on-raspberry-pi (How to separate the grid)
 * https://pyimagesearch.com/2020/08/10/opencv-sudoku-solver-and-ocr/ (info about ocr process - ignoring cell if < 3% filled)
 * https://medium.com/hackernoon/sudoku-solver-w-golang-opencv-3-2-3972ed3baae2 (talks about newspaper puzzles)
+* https://github.com/darkeclipz/sudokai (Hough lines for segmenting the puzzle)
+* https://stackoverflow.com/questions/9413216/simple-digit-recognition-ocr-in-opencv-python (Alternative to tesseract for OCR in opencv?) 
+* https://blog.scottlogic.com/2020/01/03/webassembly-sudoku-solver.html (using ROI to apply changes only to cells)
+* https://opencvpython.blogspot.com/2012/06/some-common-questions.html (general cv stuff)
+* https://stackoverflow.com/questions/10196198/how-to-remove-convexity-defects-in-a-sudoku-square (Fixing warped grids)
 
 
 Ideas:
 * Dilate image to increase thickness of lines
+* Gamma correction??? (See comment for https://stackoverflow.com/questions/10196198/how-to-remove-convexity-defects-in-a-sudoku-square)
 
 
 Algorithm (idea):
