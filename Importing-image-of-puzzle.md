@@ -8,6 +8,8 @@ Resources:
 * https://opencvpython.blogspot.com/2012/06/some-common-questions.html (general cv stuff)
 * https://stackoverflow.com/questions/10196198/how-to-remove-convexity-defects-in-a-sudoku-square (Fixing warped grids)
 
+Test data:
+* https://www.kaggle.com/datasets/mexwell/sudoku-image-dataset
 
 Ideas:
 * Dilate image to increase thickness of lines
