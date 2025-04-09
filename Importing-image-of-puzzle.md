@@ -10,6 +10,7 @@ Resources:
 
 Test data:
 * https://www.kaggle.com/datasets/mexwell/sudoku-image-dataset
+* https://github.com/wichtounet/sudoku_dataset
 
 Ideas:
 * Dilate image to increase thickness of lines
