@@ -17,6 +17,7 @@ Ideas:
 * Gamma correction??? (See comment for https://stackoverflow.com/questions/10196198/how-to-remove-convexity-defects-in-a-sudoku-square)
    * https://www.emgu.com/wiki/files/4.5.1/document/html/8e9fe7a4-4e67-3818-ecdf-27e3673c198a.htm (gamma correction in emgu.cv)
 * cv2.RETR_EXTERNAL: Retrieves only the extreme outer contours
+* [Increasing contrast](Increasing-Contrast)
 
 Algorithm (idea):
 * Extract grid: gray, blur, threshold, largest contour, warp perspective
