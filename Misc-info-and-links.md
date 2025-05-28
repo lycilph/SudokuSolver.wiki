@@ -25,6 +25,7 @@ Dev links:
 * MahApps library: https://mahapps.com/
 * Blazor guide: https://learn.microsoft.com/da-dk/dotnet/architecture/blazor-for-web-forms-developers/?WT.mc_id=dotnet-35129-website
   * General web stuff: https://dotnet.microsoft.com/en-us/learn/dotnet/architecture-guides?utm_source=aspnet-start-page&utm_campaign=vside
+* Windows 11 style for wpf: https://www.thomasclaudiushuber.com/2025/02/21/wpf-in-net-9-0-windows-11-theming/
  
 Example of implementation:
  * https://github.com/kurtanr/SimpleSudokuSolver
